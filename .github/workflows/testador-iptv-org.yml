@@ -1,0 +1,75 @@
+name: RAF TV FACIL - Testador IPTV-Org Brasil
+'on':
+  workflow_dispatch: {}
+permissions:
+  contents: read
+jobs:
+  testar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - name: Consultar e testar sinais
+        shell: bash
+        run: |
+          mkdir -p resultado
+          python3 - <<'PY'
+          import csv, json, re, urllib.request, urllib.parse, concurrent.futures, pathlib, unicodedata
+          base='https://iptv-org.github.io/iptv/countries/br.m3u'
+          def fetch(url, limit=262144):
+              req=urllib.request.Request(url,headers={'User-Agent':'RAF-TV-Facil-Validator/1.0'})
+              with urllib.request.urlopen(req,timeout=8) as r:
+                  return r.read(limit).decode('utf-8-sig',errors='replace'),r.geturl()
+          data,_=fetch(base, 4000000)
+          def norm(s): return ''.join(c for c in unicodedata.normalize('NFKD',s.casefold()) if c.isalnum() and not unicodedata.combining(c))
+          old=json.loads(pathlib.Path('canais.json').read_text())['channels']
+          names={norm(x['name']) for x in old}; urls={x['url'] for x in old}
+          for x in old: urls.update(x.get('alternatives',[]))
+          entries=[]; meta=None; special=False
+          for line in data.splitlines():
+              line=line.strip()
+              if line.startswith('#EXTINF:'): meta=line; special=False
+              elif line.startswith(('#EXTVLCOPT','#KODIPROP','#EXTHTTP')): special=True
+              elif line and not line.startswith('#') and meta:
+                  name=meta.split(',',1)[-1]; name=re.sub(r'\s*\(\d+p\)|\s*\[[^]]+\]','',name).strip()
+                  entries.append((name,line,meta,special)); meta=None
+          def test(e):
+              n,u,m,s=e
+              if norm(n) in names or u in urls: return n,u,'existente'
+              if not u.startswith('https://') or s or 'Geo-blocked' in m or 'Not 24/7' in m: return n,u,'ignorado: incompatível ou restrito'
+              try:
+                  content,final=fetch(u)
+                  if not final.startswith('https://') or not content.lstrip().startswith('#EXTM3U'): return n,u,'não HLS'
+                  if '#EXT-X-KEY' in content and 'METHOD=NONE' not in content: return n,u,'proteção: revisão necessária'
+                  if '#EXT-X-STREAM-INF' in content:
+                      child=next((l.strip() for l in content.splitlines() if l.strip() and not l.startswith('#')),None)
+                      if not child: return n,u,'manifesto sem variante'
+                      content,final=fetch(urllib.parse.urljoin(final,child))
+                  if not final.startswith('https://') or '#EXTINF:' not in content: return n,u,'sem segmentos'
+                  if '#EXT-X-KEY' in content and 'METHOD=NONE' not in content: return n,u,'proteção: revisão necessária'
+                  return n,u,'HLS acessível: revisar direitos'
+              except Exception as ex: return n,u,'falha: '+str(ex)[:180]
+          with concurrent.futures.ThreadPoolExecutor(max_workers=10) as pool: rows=list(pool.map(test,entries))
+          with open('resultado/relatorio.csv','w',encoding='utf-8-sig',newline='') as f:
+              w=csv.writer(f); w.writerow(['Canal','URL','Resultado']); w.writerows(rows)
+          # A lista de teste só é gerada para fontes expressamente aprovadas pelo operador.
+          # Arquivo opcional autorizados.json: array de URLs com permissão de integração verificada.
+          p=pathlib.Path('autorizados.json'); allowed=set(json.loads(p.read_text())) if p.exists() else set()
+          grouped={}
+          for n,u,status in rows:
+              if status=='HLS acessível: revisar direitos' and u in allowed:
+                  k=norm(n)
+                  if k not in grouped: grouped[k]={'name':n[:60],'url':u,'category':'Outros','format':'hls'}
+                  elif u!=grouped[k]['url'] and len(grouped[k].get('alternatives',[]))<2 and u not in grouped[k].get('alternatives',[]): grouped[k].setdefault('alternatives',[]).append(u)
+          candidates=list(grouped.values())
+          for i in range(0,len(candidates),200):
+              pathlib.Path(f'resultado/canais-teste-{i//200+1}.json').write_text(json.dumps({'channels':candidates[i:i+200]},ensure_ascii=False,indent=2))
+          from collections import Counter
+          counts=Counter(s.split(':')[0] for _,_,s in rows)
+          summary='Entradas analisadas: '+str(len(rows))+'\n'+ '\n'.join(f'{k}: {v}' for k,v in counts.items())+'\nCanais autorizados para exportação: '+str(len(candidates))+'\nHLS acessível não comprova reprodução nem licença. Lista oficial não modificada.\n'
+          pathlib.Path('resultado/resumo.txt').write_text(summary); print(summary)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: RAF-IPTV-ORG-RELATORIO
+          path: resultado/
