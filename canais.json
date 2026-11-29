@@ -502,6 +502,96 @@
       "url": "https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8",
       "category": "Séries e comédia",
       "format": "hls"
+    },
+    {
+      "name": "Qello Concerts by Stingray",
+      "url": "https://lotus.stingray.com/manifest/qello-qello001-montreal/samsungtvplus/master.m3u8",
+      "category": "Shows e músicas",
+      "format": "hls"
+    },
+    {
+      "name": "Stingray Classica",
+      "url": "https://lotus.stingray.com/manifest/classica-cla008-montreal/samsungtvplus/master.m3u8",
+      "category": "Shows e músicas",
+      "format": "hls"
+    },
+    {
+      "name": "Stingray DJAZZ",
+      "url": "https://lotus.stingray.com/manifest/djazz-djaads-montreal/samsungtvplus/master.m3u8",
+      "category": "Shows e músicas",
+      "format": "hls"
+    },
+    {
+      "name": "Rock TV",
+      "url": "https://tv.broadcasting.ro/rocktv/85c83a80-4f71-4f2d-a8d6-43f676896bcb.m3u8",
+      "category": "Shows e músicas",
+      "format": "hls"
+    },
+    {
+      "name": "Fama TV",
+      "url": "https://tv2.fastcast4u.com:3310/live/famatvlive.m3u8",
+      "category": "Shows e músicas",
+      "format": "hls"
+    },
+    {
+      "name": "RFPtv",
+      "url": "https://video03.logicahost.com.br/rfptv/rfptv/playlist.m3u8",
+      "category": "Shows e músicas",
+      "format": "hls"
+    },
+    {
+      "name": "Muzangala TV",
+      "url": "https://5cf4a2c2512a2.streamlock.net/tvmuzangala/tvmuzangala/playlist.m3u8",
+      "category": "Shows e músicas",
+      "format": "hls"
+    },
+    {
+      "name": "Stingray Everything 80s",
+      "url": "https://lotus.stingray.com/manifest/ose-128ads-montreal/samsungtvplus/master.m3u8",
+      "category": "Shows e músicas",
+      "format": "hls"
+    },
+    {
+      "name": "Stingray Classic Rock",
+      "url": "https://lotus.stingray.com/manifest/ose-101ads-montreal/samsungtvplus/master.m3u8",
+      "category": "Shows e músicas",
+      "format": "hls"
+    },
+    {
+      "name": "Stingray Hot Country",
+      "url": "https://lotus.stingray.com/manifest/ose-108ads-montreal/samsungtvplus/master.m3u8",
+      "category": "Shows e músicas",
+      "format": "hls"
+    },
+    {
+      "name": "Racer Select",
+      "url": "https://d85qrcmltdfp8.cloudfront.net/MAVTV_Select.m3u8",
+      "category": "Outros",
+      "format": "hls"
+    },
+    {
+      "name": "RACER International FAST",
+      "url": "https://amg00378-mavtv-amg00378c2-rakuten-us-1048.playouts.now.amagi.tv/playlist/amg00378-mavtvfast-motorsportsnetwork-rakutenus/playlist.m3u8",
+      "category": "Outros",
+      "format": "hls"
+    },
+    {
+      "name": "Trace Sport Stars",
+      "url": "https://amg01131-tracetv-amg01131c2-stirr-us-4392.playouts.now.amagi.tv/playlist.m3u8",
+      "category": "Outros",
+      "format": "hls"
+    },
+    {
+      "name": "FIFA+ Estados Unidos",
+      "url": "https://d2w9q46ikgrcwx.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-of5cbk3sav3w5/v1/sysdata_s_p_a_fifa_7/samsungheadend_us/latest/main/hls/playlist.m3u8",
+      "category": "Outros",
+      "format": "hls"
+    },
+    {
+      "name": "Kuriakos Kids",
+      "url": "https://w2.manasat.com/kkids/smil:kkids.smil/playlist.m3u8",
+      "category": "Desenhos",
+      "format": "hls"
     }
   ]
 }
