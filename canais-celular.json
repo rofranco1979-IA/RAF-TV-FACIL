@@ -1,0 +1,659 @@
+{
+  "channels": [
+    {
+      "name": "SBT Interior",
+      "url": "https://cdn.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/playlist.m3u8",
+      "category": "TV aberta",
+      "alternatives": [
+        "https://cdn.live.br1.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/chunklist.m3u8"
+      ],
+      "number": 1
+    },
+    {
+      "name": "TV Cultura",
+      "url": "https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8",
+      "category": "TV aberta",
+      "alternatives": [
+        "https://v-us-01.wisestream.io/memfs/e8740862-7a1f-45f3-acb2-4f357e144059.m3u8"
+      ],
+      "number": 2
+    },
+    {
+      "name": "Record News",
+      "url": "https://rnw-rn.otteravision.com/rnw/rn/rnw_rn.m3u8",
+      "category": "Notícias",
+      "number": 3
+    },
+    {
+      "name": "SBT News",
+      "url": "https://dai.google.com/linear/hls/event/1XSOdtQ0SH2G8OEmEfGgjQ/master.m3u8",
+      "category": "Notícias",
+      "number": 4
+    },
+    {
+      "name": "Rede Brasil de Televisão",
+      "url": "https://redebrasil.nuvemplay.live/hls/stream.m3u8",
+      "category": "TV aberta",
+      "number": 5
+    },
+    {
+      "name": "TV Câmara",
+      "url": "https://stream3.camara.gov.br/tv1/manifest.m3u8",
+      "category": "Públicos e educativos",
+      "number": 6
+    },
+    {
+      "name": "TV Brasil",
+      "url": "https://tvbrasil-stream.ebc.com.br/index.m3u8",
+      "category": "Públicos e educativos",
+      "number": 7
+    },
+    {
+      "name": "Canal Gov",
+      "url": "https://canalgov-stream.ebc.com.br/index.m3u8",
+      "category": "Públicos e educativos",
+      "number": 8
+    },
+    {
+      "name": "Canal Educação",
+      "url": "https://canaleducacao-stream.ebc.com.br/index.m3u8",
+      "category": "Públicos e educativos",
+      "number": 9
+    },
+    {
+      "name": "Rede Minas",
+      "url": "https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8",
+      "category": "Públicos e educativos",
+      "number": 10
+    },
+    {
+      "name": "Record",
+      "url": "https://cdn.jmvstream.com/w/LVW-10842/LVW10842_513N26MDBL/chunklist.m3u8",
+      "category": "TV aberta",
+      "number": 12
+    },
+    {
+      "name": "Rede Gospel",
+      "url": "https://redegospel-aovivo.nuvemplay.live/hls/stream.m3u8",
+      "category": "Religiosos",
+      "number": 13
+    },
+    {
+      "name": "TV Pai Eterno",
+      "url": "https://video09.logicahost.com.br/paieterno/paieterno/playlist.m3u8",
+      "category": "Religiosos",
+      "number": 14
+    },
+    {
+      "name": "TVE RS",
+      "url": "https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8",
+      "category": "Públicos e educativos",
+      "number": 15
+    },
+    {
+      "name": "Runtime TV e Filmes",
+      "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=2153",
+      "category": "Filmes e faroeste",
+      "number": 16
+    },
+    {
+      "name": "Runtime Ação",
+      "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=2552",
+      "category": "Filmes e faroeste",
+      "number": 17
+    },
+    {
+      "name": "Runtime Comédia",
+      "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=2553",
+      "category": "Filmes e faroeste",
+      "number": 18
+    },
+    {
+      "name": "Runtime Família",
+      "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=5589",
+      "category": "Filmes e faroeste",
+      "number": 19
+    },
+    {
+      "name": "Runtime Romance",
+      "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=4866",
+      "category": "Filmes e faroeste",
+      "number": 20
+    },
+    {
+      "name": "Toon Goggles Brasil",
+      "url": "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=5442",
+      "category": "Desenhos",
+      "number": 21
+    },
+    {
+      "name": "RedeTV! Mais",
+      "url": "https://cdn.live.br1.jmvstream.com/webtv/AVJ-15235/playlist/playlist.m3u8",
+      "category": "TV aberta",
+      "number": 22
+    },
+    {
+      "name": "RedeTV! Paraná",
+      "url": "https://tv01.zas.media:1936/redetvparana/redetvparana/playlist.m3u8",
+      "category": "TV aberta",
+      "number": 23
+    },
+    {
+      "name": "Canal 25 Jundiaí",
+      "url": "https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8",
+      "category": "TV aberta",
+      "number": 24
+    },
+    {
+      "name": "AWTV",
+      "url": "https://awtv.nuvemplay.live/hls/stream.m3u8",
+      "category": "Filmes e faroeste",
+      "number": 25
+    },
+    {
+      "name": "Cultura FAST",
+      "url": "https://fpa-gateway.tvcultura.com.br:8181/memfs/606caef0-a290-413d-9f1f-8fcdb3a73831.m3u8",
+      "category": "Públicos e educativos",
+      "number": 26
+    },
+    {
+      "name": "TV UFOP",
+      "url": "https://app.tvufop.com.br/hls/tvufop.m3u8",
+      "category": "Públicos e educativos",
+      "number": 27
+    },
+    {
+      "name": "TV Brasil Internacional",
+      "url": "https://tvbrasilinternacional-stream.ebc.com.br/index.m3u8",
+      "category": "TV aberta",
+      "number": 28
+    },
+    {
+      "name": "Canal UOL",
+      "url": "https://video24.mais.uol.com.br/live/6146.m3u8",
+      "category": "Notícias",
+      "number": 29
+    },
+    {
+      "name": "Amazon Sat",
+      "url": "https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8",
+      "category": "TV aberta",
+      "number": 30
+    },
+    {
+      "name": "TV Comunitária DF",
+      "url": "https://5b7f3c45ab7c2.streamlock.net/8008/8008/playlist.m3u8",
+      "category": "Públicos e educativos",
+      "alternatives": [
+        "https://5b7f3c45ab7c2.streamlock.net/8008/smil:8008.smil/playlist.m3u8?DVR="
+      ],
+      "number": 31
+    },
+    {
+      "name": "CNN Brasil",
+      "url": "https://d25usgadhphvwi.cloudfront.net/hls/main.m3u8",
+      "category": "Notícias",
+      "number": 32
+    },
+    {
+      "name": "Times Brasil (CNBC)",
+      "url": "https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/21fdb6dd7491406bba86497a24390a25/playlist.m3u8",
+      "category": "Notícias",
+      "number": 33
+    },
+    {
+      "name": "J3News TV",
+      "url": "https://video01.brascast.com/d92ebb4f/d92ebb4f/playlist.m3u8",
+      "category": "Notícias",
+      "number": 34
+    },
+    {
+      "name": "Classique TV",
+      "url": "https://stmv1.srvif.com/classique/classique/playlist.m3u8",
+      "category": "Filmes e faroeste",
+      "number": 35
+    },
+    {
+      "name": "MyTime Movie Network",
+      "url": "https://appletree-mytime-samsungbrazil.amagi.tv/playlist.m3u8",
+      "category": "Filmes e faroeste",
+      "number": 36
+    },
+    {
+      "name": "CINDIE TV",
+      "url": "https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/352.m3u8",
+      "category": "Filmes e faroeste",
+      "number": 37
+    },
+    {
+      "name": "Gospel Cartoon",
+      "url": "https://stmv1.srvif.com/gospelcartoon/gospelcartoon/playlist.m3u8",
+      "category": "Desenhos",
+      "number": 38
+    },
+    {
+      "name": "TV Aparecida",
+      "url": "https://cdn.jmvstream.com/w/LVW-9716/LVW9716_HbtQtezcaw/playlist.m3u8",
+      "category": "Religiosos",
+      "number": 39
+    },
+    {
+      "name": "TV Terceiro Anjo",
+      "url": "https://streamer1.streamhost.org/salive/GMI3anjoh/playlist.m3u8",
+      "category": "Religiosos",
+      "number": 40
+    },
+    {
+      "name": "Alpha FM 101.7 — São Paulo",
+      "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_ALPHAFM_ADP.aac",
+      "category": "Rádios on-line",
+      "format": "audio",
+      "number": 41
+    },
+    {
+      "name": "Saudade FM 99.7",
+      "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/SAUDADE_FMAAC.aac",
+      "category": "Rádios on-line",
+      "format": "audio",
+      "number": 42
+    },
+    {
+      "name": "Jovem Pan — Campinas",
+      "url": "https://ssl.srvstm.com:6808/;",
+      "category": "Rádios on-line",
+      "format": "audio",
+      "logo": "https://jovempannewscampinas.com.br/wp-content/uploads/2020/10/JP-CAMPINAS-Logo-site-4.png",
+      "number": 43
+    },
+    {
+      "name": "Band FM Triângulo",
+      "url": "https://stm28.xcast.com.br:11364/stream",
+      "category": "Rádios on-line",
+      "format": "audio",
+      "number": 44
+    },
+    {
+      "name": "BandNews FM — São Paulo",
+      "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/BANDNEWSFM_SPAAC.m3u8",
+      "category": "Rádios on-line",
+      "format": "hls",
+      "number": 45
+    },
+    {
+      "name": "CBN — São Paulo",
+      "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/CBN_SPAAC.aac",
+      "category": "Rádios on-line",
+      "format": "audio",
+      "number": 46
+    },
+    {
+      "name": "CBN — Campinas",
+      "url": "https://8214.brasilstream.com.br/stream",
+      "category": "Rádios on-line",
+      "format": "audio",
+      "number": 47
+    },
+    {
+      "name": "Nativa FM 95.3 — São Paulo",
+      "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/NATIVA_SPAAC.m3u8",
+      "category": "Rádios on-line",
+      "format": "hls",
+      "number": 48
+    },
+    {
+      "name": "Rádio Disney 91.3",
+      "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/DISNEY_BRA_SP_ADP.aac",
+      "category": "Rádios on-line",
+      "format": "audio",
+      "number": 49
+    },
+    {
+      "name": "Rádio Nacional — São Paulo",
+      "url": "https://radionacionalfmsp-stream.ebc.com.br/ebc/radionacionalfmsp/playlist.m3u8",
+      "category": "Rádios on-line",
+      "format": "hls",
+      "number": 50
+    },
+    {
+      "name": "Rádio MEC FM",
+      "url": "https://radiomecfm-stream.ebc.com.br/ebc/radiomecfm/MEC_FM-mp4a_277200_eng=20000.m3u8",
+      "category": "Rádios on-line",
+      "format": "hls",
+      "number": 51
+    },
+    {
+      "name": "Geração Sertanejo Universitário",
+      "url": "https://stream.geracaoradios.com.br/listen/sertanejouniversitario/radio",
+      "category": "Rádios por ritmo",
+      "format": "audio",
+      "number": 52
+    },
+    {
+      "name": "Rádio Café Modão",
+      "url": "https://stm22.xcast.com.br:8866/",
+      "category": "Rádios por ritmo",
+      "format": "audio",
+      "logo": "https://radiocafeviola.com.br/images/radio-cafe-modao.png",
+      "number": 53
+    },
+    {
+      "name": "Rádio Tok — Sertanejo",
+      "url": "https://cast2.hoost.com.br:20088/stream",
+      "category": "Rádios por ritmo",
+      "format": "audio",
+      "number": 54
+    },
+    {
+      "name": "MGT Love Hits",
+      "url": "https://cast.mgtradio.net/radio/8010/aac",
+      "category": "Rádios por ritmo",
+      "format": "audio",
+      "number": 55
+    },
+    {
+      "name": "MGT Brasil Hits",
+      "url": "https://cast.mgtradio.net/radio/8030/aac",
+      "category": "Rádios por ritmo",
+      "format": "audio",
+      "number": 56
+    },
+    {
+      "name": "MGT Forró",
+      "url": "https://cast.mgtradio.net/radio/8050/aac",
+      "category": "Rádios por ritmo",
+      "format": "audio",
+      "number": 57
+    },
+    {
+      "name": "MGT Rock",
+      "url": "https://cast.mgtradio.net/radio/8090/aac",
+      "category": "Rádios por ritmo",
+      "format": "audio",
+      "number": 58
+    },
+    {
+      "name": "MGT Gospel",
+      "url": "https://cast.mgtradio.net/radio/8040/aac",
+      "category": "Rádios por ritmo",
+      "format": "audio",
+      "number": 59
+    },
+    {
+      "name": "MGT Light",
+      "url": "https://cast.mgtradio.net/radio/8070/aac",
+      "category": "Rádios por ritmo",
+      "format": "audio",
+      "number": 60
+    },
+    {
+      "name": "MGT Dance Hits",
+      "url": "https://cast.mgtradio.net/radio/8080/aac",
+      "category": "Rádios por ritmo",
+      "format": "audio",
+      "number": 61
+    },
+    {
+      "name": "MGT Country",
+      "url": "https://cast.mgtradio.net/radio/8110/aac",
+      "category": "Rádios por ritmo",
+      "format": "audio",
+      "number": 62
+    },
+    {
+      "name": "Studio94 Flashback",
+      "url": "https://s2.tgastream.com.br:17697/stream",
+      "category": "Rádios por ritmo",
+      "format": "audio",
+      "number": 63
+    },
+    {
+      "name": "Hunter FM — Pagode",
+      "url": "https://live.hunter.fm/pagode_normal",
+      "category": "Rádios por ritmo",
+      "format": "audio",
+      "logo": "https://hunter.fm/_nuxt/icons/icon_64x64.5c2fd0.png",
+      "number": 64
+    },
+    {
+      "name": "Geração Samba e Pagode",
+      "url": "https://stream.geracaoradios.com.br/listen/samba/radio",
+      "category": "Rádios por ritmo",
+      "format": "audio",
+      "number": 65
+    },
+    {
+      "name": "Rádio Só MPB",
+      "url": "https://s27.maxcast.com.br:8103/live",
+      "category": "Rádios por ritmo",
+      "format": "audio",
+      "number": 66
+    },
+    {
+      "name": "Rádio Scalla Instrumental",
+      "url": "https://s01.svrdedicado.org:6782/stream",
+      "category": "Rádios por ritmo",
+      "format": "audio",
+      "number": 67
+    },
+    {
+      "name": "Radio Paradise",
+      "url": "https://stream.radioparadise.com/mp3-128",
+      "category": "Rádios por ritmo",
+      "format": "audio",
+      "number": 68
+    },
+    {
+      "name": "+MaisUm",
+      "url": "https://stream.ichibansys.com:3230/hybrid/play.m3u8",
+      "category": "Shows e músicas",
+      "format": "hls",
+      "number": 69
+    },
+    {
+      "name": "Lamore Rock Show WebTV",
+      "url": "https://a.cdni.live/rodrigo2364/rodrigo2364/playlist.m3u8",
+      "category": "Shows e músicas",
+      "format": "hls",
+      "number": 70
+    },
+    {
+      "name": "TV Cajui Web",
+      "url": "https://cdn.live.br1.jmvstream.com/webtv/tvcajui/playlist/playlist.m3u8",
+      "category": "Shows e músicas",
+      "format": "hls",
+      "number": 71
+    },
+    {
+      "name": "RetroStrange TV",
+      "url": "https://live.retrostrange.com/hls/stream.m3u8",
+      "category": "Filmes e faroeste",
+      "format": "hls",
+      "number": 72
+    },
+    {
+      "name": "GE Fast",
+      "url": "https://amg00716-globo-amg00716c1-tcl-br-9495.playouts.now.amagi.tv/playlist.m3u8",
+      "alternatives": [
+        "https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/Globo/GE_Fast_BR/GE_Fast.m3u8"
+      ],
+      "category": "Outros",
+      "format": "hls",
+      "number": 73
+    },
+    {
+      "name": "Red Bull TV BR",
+      "url": "https://d03ae6b5c6724c24867e97a3dc04934a.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1026-WORBBRPTFAST-WHALETVPLUS/1026/hls/master/playlist.m3u8",
+      "category": "Outros",
+      "format": "hls",
+      "number": 74
+    },
+    {
+      "name": "TV A Crítica",
+      "url": "https://cdn.live.br1.jmvstream.com/w/LVW-20715/LVW20715_50E3x2MCm2/playlist.m3u8",
+      "category": "TV aberta",
+      "format": "hls",
+      "number": 78
+    },
+    {
+      "name": "Aratu On",
+      "url": "https://cdn.live.br1.jmvstream.com/w/LVW-9359/LVW9359_XSyReL0QVf/playlist.m3u8",
+      "category": "TV aberta",
+      "format": "hls",
+      "number": 79
+    },
+    {
+      "name": "Catve Master TV",
+      "url": "https://5b33b873179a2.streamlock.net:1443/mastertv/livestream/playlist.m3u8",
+      "category": "TV aberta",
+      "format": "hls",
+      "number": 80
+    },
+    {
+      "name": "VEJA+ TV",
+      "url": "https://gpa-vja-samsungtvplus-br.otteravision.com/gpa/vja/vja.m3u8",
+      "category": "Notícias",
+      "format": "hls",
+      "number": 81
+    },
+    {
+      "name": "TV BRICS",
+      "url": "https://porbrics.mediacdn.ru/cdn/brics/portuguese/playlist.m3u8",
+      "category": "Notícias",
+      "format": "hls",
+      "number": 82
+    },
+    {
+      "name": "L!ke",
+      "url": "https://cnl-cl.otteravision.com/cnl/cl_h265/cl_h265.m3u8",
+      "category": "Filmes e faroeste",
+      "format": "hls",
+      "number": 83
+    },
+    {
+      "name": "TV+Pet",
+      "url": "https://stmv5.samcast.com.br/tvmaispet6354/tvmaispet6354/playlist.m3u8",
+      "category": "Outros",
+      "format": "hls",
+      "number": 84
+    },
+    {
+      "name": "Rede SPTV",
+      "url": "https://video01.logicahost.com.br/websptv/websptv/playlist.m3u8",
+      "category": "TV aberta",
+      "format": "hls",
+      "number": 85
+    },
+    {
+      "name": "Retro Cartoon",
+      "url": "https://stmv1.video.brstream.com.br/retrotv/retrotv/chunklist_w1069200121.m3u8",
+      "category": "Desenhos",
+      "format": "hls",
+      "number": 86
+    },
+    {
+      "name": "Loading",
+      "url": "https://stmv1.srvif.com/loadingtv/loadingtv/playlist.m3u8",
+      "category": "Desenhos",
+      "format": "hls",
+      "number": 87
+    },
+    {
+      "name": "TV Series",
+      "url": "https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8",
+      "category": "Séries e comédia",
+      "format": "hls",
+      "number": 88
+    },
+    {
+      "name": "Qello Concerts by Stingray",
+      "url": "https://lotus.stingray.com/manifest/qello-qello001-montreal/samsungtvplus/master.m3u8",
+      "category": "Shows e músicas",
+      "format": "hls",
+      "number": 89
+    },
+    {
+      "name": "Stingray Classica",
+      "url": "https://lotus.stingray.com/manifest/classica-cla008-montreal/samsungtvplus/master.m3u8",
+      "category": "Shows e músicas",
+      "format": "hls",
+      "number": 90
+    },
+    {
+      "name": "Stingray DJAZZ",
+      "url": "https://lotus.stingray.com/manifest/djazz-djaads-montreal/samsungtvplus/master.m3u8",
+      "category": "Shows e músicas",
+      "format": "hls",
+      "number": 91
+    },
+    {
+      "name": "Rock TV",
+      "url": "https://tv.broadcasting.ro/rocktv/85c83a80-4f71-4f2d-a8d6-43f676896bcb.m3u8",
+      "category": "Shows e músicas",
+      "format": "hls",
+      "number": 92
+    },
+    {
+      "name": "Fama TV",
+      "url": "https://tv2.fastcast4u.com:3310/live/famatvlive.m3u8",
+      "category": "Shows e músicas",
+      "format": "hls",
+      "number": 93
+    },
+    {
+      "name": "RFPtv",
+      "url": "https://video03.logicahost.com.br/rfptv/rfptv/playlist.m3u8",
+      "category": "Shows e músicas",
+      "format": "hls",
+      "number": 94
+    },
+    {
+      "name": "Muzangala TV",
+      "url": "https://5cf4a2c2512a2.streamlock.net/tvmuzangala/tvmuzangala/playlist.m3u8",
+      "category": "Shows e músicas",
+      "format": "hls",
+      "number": 95
+    },
+    {
+      "name": "Stingray Everything 80s",
+      "url": "https://lotus.stingray.com/manifest/ose-128ads-montreal/samsungtvplus/master.m3u8",
+      "category": "Shows e músicas",
+      "format": "hls",
+      "number": 96
+    },
+    {
+      "name": "Stingray Classic Rock",
+      "url": "https://lotus.stingray.com/manifest/ose-101ads-montreal/samsungtvplus/master.m3u8",
+      "category": "Shows e músicas",
+      "format": "hls",
+      "number": 97
+    },
+    {
+      "name": "Stingray Hot Country",
+      "url": "https://lotus.stingray.com/manifest/ose-108ads-montreal/samsungtvplus/master.m3u8",
+      "category": "Shows e músicas",
+      "format": "hls",
+      "number": 98
+    },
+    {
+      "name": "RACER International FAST",
+      "url": "https://amg00378-mavtv-amg00378c2-rakuten-us-1048.playouts.now.amagi.tv/playlist/amg00378-mavtvfast-motorsportsnetwork-rakutenus/playlist.m3u8",
+      "category": "Outros",
+      "format": "hls",
+      "number": 100
+    },
+    {
+      "name": "FIFA+ Estados Unidos",
+      "url": "https://d2w9q46ikgrcwx.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-of5cbk3sav3w5/v1/sysdata_s_p_a_fifa_7/samsungheadend_us/latest/main/hls/playlist.m3u8",
+      "category": "Outros",
+      "format": "hls",
+      "number": 102
+    },
+    {
+      "name": "Kuriakos Kids",
+      "url": "https://w2.manasat.com/kkids/smil:kkids.smil/playlist.m3u8",
+      "category": "Desenhos",
+      "format": "hls",
+      "number": 103
+    }
+  ]
+}

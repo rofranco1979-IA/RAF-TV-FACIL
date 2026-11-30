@@ -1,0 +1,175 @@
+{
+  "channels": [
+    {
+      "name": "SBT Interior",
+      "url": "https://cdn.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/playlist.m3u8",
+      "category": "TV aberta",
+      "alternatives": [
+        "https://cdn.live.br1.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/chunklist.m3u8"
+      ],
+      "number": 1
+    },
+    {
+      "name": "Record News",
+      "url": "https://rnw-rn.otteravision.com/rnw/rn/rnw_rn.m3u8",
+      "category": "Notícias",
+      "number": 3
+    },
+    {
+      "name": "TV Brasil",
+      "url": "https://tvbrasil-stream.ebc.com.br/index.m3u8",
+      "category": "Públicos e educativos",
+      "number": 7
+    },
+    {
+      "name": "Canal Gov",
+      "url": "https://canalgov-stream.ebc.com.br/index.m3u8",
+      "category": "Públicos e educativos",
+      "number": 8
+    },
+    {
+      "name": "Canal Educação",
+      "url": "https://canaleducacao-stream.ebc.com.br/index.m3u8",
+      "category": "Públicos e educativos",
+      "number": 9
+    },
+    {
+      "name": "Record",
+      "url": "https://cdn.jmvstream.com/w/LVW-10842/LVW10842_513N26MDBL/chunklist.m3u8",
+      "category": "TV aberta",
+      "number": 12
+    },
+    {
+      "name": "RedeTV! Mais",
+      "url": "https://cdn.live.br1.jmvstream.com/webtv/AVJ-15235/playlist/playlist.m3u8",
+      "category": "TV aberta",
+      "number": 22
+    },
+    {
+      "name": "TV Brasil Internacional",
+      "url": "https://tvbrasilinternacional-stream.ebc.com.br/index.m3u8",
+      "category": "TV aberta",
+      "number": 28
+    },
+    {
+      "name": "Canal UOL",
+      "url": "https://video24.mais.uol.com.br/live/6146.m3u8",
+      "category": "Notícias",
+      "number": 29
+    },
+    {
+      "name": "TV Aparecida",
+      "url": "https://cdn.jmvstream.com/w/LVW-9716/LVW9716_HbtQtezcaw/playlist.m3u8",
+      "category": "Religiosos",
+      "number": 39
+    },
+    {
+      "name": "Rádio Nacional — São Paulo",
+      "url": "https://radionacionalfmsp-stream.ebc.com.br/ebc/radionacionalfmsp/playlist.m3u8",
+      "category": "Rádios on-line",
+      "format": "hls",
+      "number": 50
+    },
+    {
+      "name": "Rádio MEC FM",
+      "url": "https://radiomecfm-stream.ebc.com.br/ebc/radiomecfm/MEC_FM-mp4a_277200_eng=20000.m3u8",
+      "category": "Rádios on-line",
+      "format": "hls",
+      "number": 51
+    },
+    {
+      "name": "TV Cajui Web",
+      "url": "https://cdn.live.br1.jmvstream.com/webtv/tvcajui/playlist/playlist.m3u8",
+      "category": "Shows e músicas",
+      "format": "hls",
+      "number": 71
+    },
+    {
+      "name": "RetroStrange TV",
+      "url": "https://live.retrostrange.com/hls/stream.m3u8",
+      "category": "Filmes e faroeste",
+      "format": "hls",
+      "number": 72
+    },
+    {
+      "name": "GE Fast",
+      "url": "https://amg00716-globo-amg00716c1-tcl-br-9495.playouts.now.amagi.tv/playlist.m3u8",
+      "alternatives": [
+        "https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/Globo/GE_Fast_BR/GE_Fast.m3u8"
+      ],
+      "category": "Outros",
+      "format": "hls",
+      "number": 73
+    },
+    {
+      "name": "TV A Crítica",
+      "url": "https://cdn.live.br1.jmvstream.com/w/LVW-20715/LVW20715_50E3x2MCm2/playlist.m3u8",
+      "category": "TV aberta",
+      "format": "hls",
+      "number": 78
+    },
+    {
+      "name": "Aratu On",
+      "url": "https://cdn.live.br1.jmvstream.com/w/LVW-9359/LVW9359_XSyReL0QVf/playlist.m3u8",
+      "category": "TV aberta",
+      "format": "hls",
+      "number": 79
+    },
+    {
+      "name": "L!ke",
+      "url": "https://cnl-cl.otteravision.com/cnl/cl_h265/cl_h265.m3u8",
+      "category": "Filmes e faroeste",
+      "format": "hls",
+      "number": 83
+    },
+    {
+      "name": "Qello Concerts by Stingray",
+      "url": "https://lotus.stingray.com/manifest/qello-qello001-montreal/samsungtvplus/master.m3u8",
+      "category": "Shows e músicas",
+      "format": "hls",
+      "number": 89
+    },
+    {
+      "name": "Stingray Classica",
+      "url": "https://lotus.stingray.com/manifest/classica-cla008-montreal/samsungtvplus/master.m3u8",
+      "category": "Shows e músicas",
+      "format": "hls",
+      "number": 90
+    },
+    {
+      "name": "Stingray DJAZZ",
+      "url": "https://lotus.stingray.com/manifest/djazz-djaads-montreal/samsungtvplus/master.m3u8",
+      "category": "Shows e músicas",
+      "format": "hls",
+      "number": 91
+    },
+    {
+      "name": "Stingray Everything 80s",
+      "url": "https://lotus.stingray.com/manifest/ose-128ads-montreal/samsungtvplus/master.m3u8",
+      "category": "Shows e músicas",
+      "format": "hls",
+      "number": 96
+    },
+    {
+      "name": "Stingray Classic Rock",
+      "url": "https://lotus.stingray.com/manifest/ose-101ads-montreal/samsungtvplus/master.m3u8",
+      "category": "Shows e músicas",
+      "format": "hls",
+      "number": 97
+    },
+    {
+      "name": "Stingray Hot Country",
+      "url": "https://lotus.stingray.com/manifest/ose-108ads-montreal/samsungtvplus/master.m3u8",
+      "category": "Shows e músicas",
+      "format": "hls",
+      "number": 98
+    },
+    {
+      "name": "RACER International FAST",
+      "url": "https://amg00378-mavtv-amg00378c2-rakuten-us-1048.playouts.now.amagi.tv/playlist/amg00378-mavtvfast-motorsportsnetwork-rakutenus/playlist.m3u8",
+      "category": "Outros",
+      "format": "hls",
+      "number": 100
+    }
+  ]
+}
