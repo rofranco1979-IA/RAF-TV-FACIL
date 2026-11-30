@@ -1,0 +1,22 @@
+{
+  "channels": [
+    {
+      "name": "Boas Novas",
+      "url": "https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8",
+      "category": "Religiosos",
+      "format": "hls"
+    },
+    {
+      "name": "TV Padre Cícero",
+      "url": "https://video01.logicahost.com.br/tvpadrecicero/tvpadrecicero/playlist.m3u8",
+      "category": "Religiosos",
+      "format": "hls"
+    },
+    {
+      "name": "TV Universal",
+      "url": "https://644398c.ha.azioncdn.net/primary/tvuniversal_480p.sdp/playlist.m3u8",
+      "category": "Religiosos",
+      "format": "hls"
+    }
+  ]
+}
